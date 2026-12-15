@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>I Love You ❤️</title>
+<title>A Little Love ❤️</title>
 
 <style>
 * {
@@ -15,9 +15,9 @@
 
 body {
   min-height: 100vh;
-  background: linear-gradient(135deg, #200018, #65002d, #21001c);
+  background: linear-gradient(135deg,#190014,#68002f,#23001c);
   color: white;
-  font-family: Arial, sans-serif;
+  font-family: Arial,sans-serif;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -26,31 +26,30 @@ body {
 }
 
 .container {
-  padding: 25px;
   width: 90%;
-  max-width: 450px;
-  position: relative;
+  max-width: 430px;
+  padding: 25px;
   z-index: 2;
 }
 
 h1 {
   color: #ffb5ce;
   font-size: 34px;
-  margin-bottom: 18px;
+  margin-bottom: 20px;
   text-shadow: 0 0 15px #ff4081;
 }
 
 p {
   color: #ffe0eb;
-  line-height: 1.7;
+  line-height: 1.8;
   margin: 15px 0;
 }
 
 .envelope {
   font-size: 100px;
   cursor: pointer;
-  animation: bounce 1.5s infinite;
   margin: 25px;
+  animation: bounce 1.5s infinite;
 }
 
 button {
@@ -62,16 +61,17 @@ button {
   font-size: 17px;
   cursor: pointer;
   box-shadow: 0 0 20px #ff3978;
-  margin-top: 20px;
-}
-
-button:hover {
-  transform: scale(1.08);
 }
 
 #message {
   display: none;
   animation: appear 1.5s ease;
+}
+
+.rose {
+  font-size: 85px;
+  margin: 20px;
+  animation: bounce 2s infinite;
 }
 
 .heart {
@@ -82,14 +82,7 @@ button:hover {
   pointer-events: none;
 }
 
-.rose {
-  font-size: 75px;
-  animation: bounce 2s infinite;
-  margin: 15px;
-}
-
 @keyframes bounce {
-  0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-12px); }
 }
 
@@ -99,15 +92,9 @@ button:hover {
 }
 
 @keyframes float {
-  from {
-    transform: translateY(0) rotate(0);
-    opacity: 0;
-  }
+  from { transform: translateY(0) rotate(0); opacity: 0; }
   20% { opacity: 1; }
-  to {
-    transform: translateY(-110vh) rotate(360deg);
-    opacity: 0;
-  }
+  to { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
 }
 </style>
 </head>
@@ -128,7 +115,6 @@ button:hover {
 
   <div id="message">
     <h1>I Love You ❤️</h1>
-
     <div class="rose">🌹</div>
 
     <p>
